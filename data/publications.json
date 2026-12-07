@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "count": 55,
   "items": [
     {
@@ -104,9 +104,9 @@
         "J. Byun"
       ],
       "journal": "Energy & Environmental Science",
-      "volume": null,
-      "issue": null,
-      "pages": null,
+      "volume": "19",
+      "issue": "23",
+      "pages": "8073-8085",
       "year": 2026,
       "date": "2026-01-01",
       "doi": "https://doi.org/10.1039/d6ee05465j",
